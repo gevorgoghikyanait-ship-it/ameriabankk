@@ -2,6 +2,7 @@ import React from 'react';
 import Header from './components/Header';
 import HeroBanner from './components/HeroBanner';
 import ServiceCard from './components/ServiceCard';
+import AppPromo from './components/AppPromo';
 
 function App() {
   const topTabsData = [
@@ -87,6 +88,13 @@ function App() {
           ))}
         </div>
       </section>
+
+      <AppPromo
+        image="https://ameriabank.am/Portals/0/Images/internal-pages/mobile-myinvest.png"
+        title="Կառավարեք Ձեր պորտֆելը MyInvest-ով"
+        description="Դիտեք Ձեր հայկական պարտատոմսերի պորտֆելը, ստացեք ընդհանուր տեղեկատվություն, հետևեք շահութաբերության փոփոխություններին ու սպասեք ավելիին։"
+        buttonText="MyAmeria"
+      />
     </div>
   );
 }
